@@ -2,7 +2,6 @@ from aiogram import Router
 from aiogram.filters import Command
 from aiogram.types import Message, CallbackQuery
 
-from btns.inline_btns import markup as enter_markup
 
 router = Router()
 
